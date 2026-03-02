@@ -1,0 +1,65 @@
+.movieCard {
+    position: relative;
+    width: 250px;
+    min-width: 250px;
+    cursor: pointer;
+    transition: transform 450ms;
+}
+
+.movieCard--large {
+    width: 350px;
+    min-width: 350px;
+}
+
+.movieCard:hover {
+    transform: scale(1.08);
+    z-index: 1;
+}
+
+.movieCard__poster {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.movieCard--large .movieCard__poster {
+    height: 450px;
+}
+
+.movieCard__placeholder {
+    width: 100%;
+    height: 150px;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.movieCard--large .movieCard__placeholder {
+    height: 450px;
+}
+
+.movieCard__info {
+    margin-top: 5px;
+    font-size: 0.8rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.movieCard:hover .movieCard__info {
+    opacity: 1;
+}
+
+.movieCard__title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.movieCard__year {
+    color: var(--netflix-grey);
+}

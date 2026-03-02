@@ -1,0 +1,62 @@
+.movieRow {
+    margin: 2vw 0;
+    padding: 0 4%;
+}
+
+.movieRow__title {
+    font-size: 1.4vw;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.movieRow__container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.movieRow__posters {
+    display: flex;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    padding: 20px 0;
+    gap: 10px;
+}
+
+.movieRow__posters::-webkit-scrollbar {
+    display: none;
+}
+
+.movieRow__nav {
+    position: absolute;
+    height: 100%;
+    width: 40px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 2rem;
+    z-index: 100;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.movieRow__container:hover .movieRow__nav {
+    opacity: 1;
+}
+
+.movieRow__nav--left {
+    left: -4%;
+}
+
+.movieRow__nav--right {
+    right: -4%;
+}
+
+@media (max-width: 768px) {
+    .movieRow__nav {
+        display: none;
+    }
+
+    .movieRow__title {
+        font-size: 1rem;
+    }
+}
